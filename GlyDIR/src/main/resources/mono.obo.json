@@ -1,0 +1,362 @@
+{
+  "metadata": {
+    "date": "2025-07-11 12:29:41.880557",
+    "format-version": "1.2",
+    "ontology": "MONO",
+    "remark": [
+      "namespace: MONO",
+      "creator: Joshua Klein <jaklein <-at-> bu.edu>"
+    ]
+  },
+  "terms": {
+    "MONO:077F5949": {
+      "_class": "term",
+      "def": "\"A generic monosaccharide with 7 backbone carbons\"",
+      "has_chemical_formula": "C7H12O6",
+      "has_monoisotopic_mass": 192.0633881022,
+      "id": "MONO:077F5949",
+      "name": "Hep",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-xgro-HEP-x:x\\nLIN\\n",
+        "?-?-Hepx",
+        "uxxxxxh",
+        "Hep"
+      ]
+    },
+    "MONO:0996D6B5": {
+      "_class": "term",
+      "def": "\"a-Hex\"",
+      "has_chemical_formula": "C6H8O6",
+      "has_monoisotopic_mass": 176.03208797392,
+      "id": "MONO:0996D6B5",
+      "name": "aHex",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-HEX-x:x|-1:a\\nLIN\\n",
+        "?-?-a-Hexx",
+        "a-Hex"
+      ]
+    },
+    "MONO:0A2A057A": {
+      "_class": "term",
+      "def": "\"A generic monosaccharide with 2 backbone carbons\"",
+      "has_chemical_formula": "C2H2O1",
+      "has_monoisotopic_mass": 42.0105646837,
+      "id": "MONO:0A2A057A",
+      "name": "Sug",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-SUG-x:x\\nLIN\\n",
+        "?-?-Sugx",
+        "uh",
+        "Sug"
+      ]
+    },
+    "MONO:0C4F1FA5": {
+      "_class": "term",
+      "def": "\"d-Hex\"",
+      "has_chemical_formula": "C6H10O4",
+      "has_monoisotopic_mass": 146.05790879894,
+      "id": "MONO:0C4F1FA5",
+      "name": "dHex",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-HEX-x:x|-1:d\\nLIN\\n",
+        "?-?-d-Hexx",
+        "uxxxdh",
+        "d-Hex"
+      ]
+    },
+    "MONO:14908737": {
+      "_class": "term",
+      "def": "\"HexN\"",
+      "has_chemical_formula": "C6H11N1O4",
+      "has_monoisotopic_mass": 161.06880783581,
+      "id": "MONO:14908737",
+      "name": "HexN",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-HEX-x:x\\n2s:amino\\nLIN\\n1:1d(-1+1)2n\\n",
+        "?-?-HexxN",
+        "uxxxxh_?*N"
+      ]
+    },
+    "MONO:1559E00E": {
+      "_class": "term",
+      "def": "\"A generic monosaccharide with 5 backbone carbons\"",
+      "has_chemical_formula": "C5H8O4",
+      "has_monoisotopic_mass": 132.0422587348,
+      "id": "MONO:1559E00E",
+      "name": "Pen",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-PEN-x:x\\nLIN\\n",
+        "?-?-Penx",
+        "uxxxh",
+        "Pen"
+      ]
+    },
+    "MONO:2281E39B": {
+      "_class": "term",
+      "def": "\"A generic monosaccharide with 4 backbone carbons\"",
+      "has_chemical_formula": "C4H6O3",
+      "has_monoisotopic_mass": 102.0316940511,
+      "id": "MONO:2281E39B",
+      "name": "Tet",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-TET-x:x\\nLIN\\n",
+        "?-?-Tetx",
+        "uxxh",
+        "Tet"
+      ]
+    },
+    "MONO:27AA9097": {
+      "_class": "term",
+      "def": "\"HexP\"",
+      "has_chemical_formula": "C6H11O8P1",
+      "has_monoisotopic_mass": 242.01915393925,
+      "id": "MONO:27AA9097",
+      "name": "HexP",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-HEX-x:x\\n2s:phosphate\\nLIN\\n1:1o(-1+1)2n\\n",
+        "?-?-HexxP",
+        "uxxxxh_?*OPO/3O/3=O"
+      ]
+    },
+    "MONO:2A76C372": {
+      "_class": "term",
+      "def": "\"Neu5Ac\"",
+      "has_chemical_formula": "C11H17N1O8",
+      "has_monoisotopic_mass": 291.09541650647,
+      "id": "MONO:2A76C372",
+      "name": "NeuAc",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-dgro-dgal-NON-x:x|1:a|2:keto|3:d\\n2s:n-acetyl\\nLIN\\n1:1d(5+1)2n\\n",
+        "?-D-Neux5NAc",
+        "Aud21122h_5*NCC/3=O",
+        "Neu5Ac",
+        "Sialic Acid",
+        "NeuAc"
+      ]
+    },
+    "MONO:2CC56422": {
+      "_class": "term",
+      "def": "\"A generic monosaccharide with 9 backbone carbons\"",
+      "has_chemical_formula": "C9H16O8",
+      "has_monoisotopic_mass": 252.0845174696,
+      "id": "MONO:2CC56422",
+      "name": "Non",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-xgro-NON-x:x\\nLIN\\n",
+        "?-?-Nonx",
+        "uxh43344h",
+        "Non"
+      ]
+    },
+    "MONO:2D673195": {
+      "_class": "term",
+      "def": "\"HexNAc(S)\"",
+      "has_chemical_formula": "C8H13N1O8S1",
+      "has_monoisotopic_mass": 283.03618737819,
+      "id": "MONO:2D673195",
+      "name": "HexNAc(S)",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-HEX-x:x\\n2s:n-acetyl\\n3s:sulfate\\nLIN\\n1:1d(-1+1)2n\\n2:1o(-1+1)3n\\n",
+        "?-?-HexxNAc(S)",
+        "uxxxxh_?*NCC/3=O_?*OSO/3=O/3=O"
+      ]
+    },
+    "MONO:5E288A08": {
+      "_class": "term",
+      "def": "\"HexNAc\"",
+      "has_chemical_formula": "C8H13N1O5",
+      "has_monoisotopic_mass": 203.07937251951,
+      "id": "MONO:5E288A08",
+      "name": "HexNAc",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-HEX-x:x\\n2s:n-acetyl\\nLIN\\n1:1d(-1+1)2n\\n",
+        "?-?-HexxNAc",
+        "uxxxxh_?*NCC/3=O"
+      ]
+    },
+    "MONO:61947BA4": {
+      "_class": "term",
+      "def": "\"Fuc\"",
+      "has_chemical_formula": "C6H10O4",
+      "has_monoisotopic_mass": 146.05790879894,
+      "id": "MONO:61947BA4",
+      "name": "Fuc",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-lgal-HEX-x:x|6:d\\nLIN\\n",
+        "?-L-Fucx",
+        "u1221m",
+        "Fucose"
+      ]
+    },
+    "MONO:70565C17": {
+      "_class": "term",
+      "def": "\"sulfate\"",
+      "has_chemical_formula": "H0O3S1",
+      "has_monoisotopic_mass": 79.95681485867999,
+      "id": "MONO:70565C17",
+      "name": "sulfate",
+      "relationship": [],
+      "synonym": [
+        "S"
+      ]
+    },
+    "MONO:854B148D": {
+      "_class": "term",
+      "def": "\"A generic monosaccharide with 6 backbone carbons\"",
+      "has_chemical_formula": "C6H10O5",
+      "has_monoisotopic_mass": 162.0528234185,
+      "id": "MONO:854B148D",
+      "name": "Hex",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-HEX-x:x\\nLIN\\n",
+        "?-?-Hexx",
+        "uxxxxh",
+        "Hex"
+      ]
+    },
+    "MONO:902FCBB1": {
+      "_class": "term",
+      "def": "\"A generic monosaccharide with 8 backbone carbons\"",
+      "has_chemical_formula": "C8H14O7",
+      "has_monoisotopic_mass": 222.0739527859,
+      "id": "MONO:902FCBB1",
+      "name": "Oct",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-OCT-x:x\\nLIN\\n",
+        "?-?-Octx",
+        "uxxxxxxh",
+        "Oct"
+      ]
+    },
+    "MONO:94551E4F": {
+      "_class": "term",
+      "def": "\"A generic monosaccharide with 3 backbone carbons\"",
+      "has_chemical_formula": "C3H4O2",
+      "has_monoisotopic_mass": 72.0211293674,
+      "id": "MONO:94551E4F",
+      "name": "Tri",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-TRI-x:x\\nLIN\\n",
+        "?-?-Trix",
+        "uxh",
+        "Tri"
+      ]
+    },
+    "MONO:96A1FF6E": {
+      "_class": "term",
+      "def": "\"HexNS\"",
+      "has_chemical_formula": "C6H11N1O7S1",
+      "has_monoisotopic_mass": 241.02562269448998,
+      "id": "MONO:96A1FF6E",
+      "name": "HexNS",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-HEX-x:x\\n2s:n-sulfate\\nLIN\\n1:1d(-1+1)2n\\n",
+        "?-?-HexxNS",
+        "uxxxxh_?*NSO/3=O/3=O"
+      ]
+    },
+    "MONO:AEC42F3F": {
+      "_class": "term",
+      "def": "\"Neu\"",
+      "has_chemical_formula": "C9H15N1O7",
+      "has_monoisotopic_mass": 249.08485182277,
+      "id": "MONO:AEC42F3F",
+      "name": "Neu",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-dgro-dgal-NON-x:x|1:a|2:keto|3:d\\n2s:amino\\nLIN\\n1:1d(5+1)2n\\n",
+        "?-D-Neux",
+        "Aud21122h_5*N",
+        "Neuraminic acid"
+      ]
+    },
+    "MONO:B24C5604": {
+      "_class": "term",
+      "def": "\"Neu5Gc\"",
+      "has_chemical_formula": "C11H17N1O9",
+      "has_monoisotopic_mass": 307.09033112603,
+      "id": "MONO:B24C5604",
+      "name": "NeuGc",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-dgro-dgal-NON-x:x|1:a|2:keto|3:d\\n2s:n-glycolyl\\nLIN\\n1:1d(5+1)2n\\n",
+        "?-D-Neux5NGc",
+        "Aud21122h_5*NCCO/3=O",
+        "Neu5Gc",
+        "NeuGc"
+      ]
+    },
+    "MONO:C16DC3FD": {
+      "_class": "term",
+      "def": "\"en,a-Hex\"",
+      "has_chemical_formula": "C6H6O5",
+      "has_monoisotopic_mass": 158.02152329022,
+      "id": "MONO:C16DC3FD",
+      "name": "en,aHex",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-HEX-x:x|-1:en|-1:a\\nLIN\\n",
+        "?-?-en,a-Hexx",
+        "en,a-Hex"
+      ]
+    },
+    "MONO:D0C22637": {
+      "_class": "term",
+      "def": "\"A generic monosaccharide with 10 backbone carbons\"",
+      "has_chemical_formula": "C10H18O9",
+      "has_monoisotopic_mass": 282.09508215330004,
+      "id": "MONO:D0C22637",
+      "name": "Dec",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-DEC-x:x\\nLIN\\n",
+        "?-?-Decx",
+        "uxxxxxxxxh",
+        "Dec"
+      ]
+    },
+    "MONO:DAD051E7": {
+      "_class": "term",
+      "def": "\"HexS\"",
+      "has_chemical_formula": "C6H10O8S1",
+      "has_monoisotopic_mass": 242.00963827718,
+      "id": "MONO:DAD051E7",
+      "name": "HexS",
+      "relationship": [],
+      "synonym": [
+        "RES\\n1b:x-HEX-x:x\\n2s:sulfate\\nLIN\\n1:1o(-1+1)2n\\n",
+        "?-?-HexxS",
+        "uxxxxh_?*OSO/3=O/3=O"
+      ]
+    },
+    "MONO:F6A18230": {
+      "_class": "term",
+      "def": "\"phosphate\"",
+      "has_chemical_formula": "H1O3P1",
+      "has_monoisotopic_mass": 79.96633052075,
+      "id": "MONO:F6A18230",
+      "name": "phosphate",
+      "relationship": [],
+      "synonym": [
+        "P"
+      ]
+    }
+  }
+}
