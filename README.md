@@ -18,10 +18,15 @@ amino acid sequence). A search space of this type may be generated using the Gly
 spaces is not supported at this time.
 
 Additional arguments include:
+
 `out=` (specifies the name of the output csv)
+
 `acquisition=` (Default: DIA. May specify DDA for DDA data)
+
 `minScan=` (starting scan number)
+
 `maxScan=` (ending scan number)
+
 `maxThreads=` (Default: 4)
 
 ## Output
